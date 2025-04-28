@@ -1,20 +1,14 @@
-title: "LEAP Data Library Prototype"
+title: "Wave Watch 3 Global Hindcasts"
 description: >
-  A prototype test for the LEAP Data Library refactor
-recipes:
-  - id: "small"
-    object: "recipe:small"
-  - id: "large"
-    object: "recipe:large"
+  This data set is a 20 year global ocean surface wave hindcast provided by Ifremer (French Research Institute for Exploitation of the Sea).
 provenance:
   providers:
-    - name: "Julius"
-      description: "Just a guy testing some recipes. Nothing to see here."
+    - name: "Ifremer"
+      description: "French Research Institute for Exploitation of the Sea."
       roles:
         - producer
         - licensor
-  license: "Just a Test"
+  license: "Attribution-ShareAlike CC BY-SA"
 maintainers:
-  - name: "Julius Busecke"
-    orcid: "0000-0001-8571-865X"
-    github: jbusecke
+  - name: "Raphael Hagen"
+    github: norlandrhagen
